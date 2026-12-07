@@ -1,0 +1,2569 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   sodipodi:docname="绘图.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.90583671"
+     inkscape:cx="294.20313"
+     inkscape:cy="492.91444"
+     inkscape:window-width="2048"
+     inkscape:window-height="1209"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer3"
+     inkscape:snap-object-midpoints="false"
+     inkscape:snap-center="false"
+     inkscape:snap-page="false" />
+  <defs
+     id="defs2">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath43">
+      <path
+         d="M 0,0 H 771 V 3216 H 0 Z"
+         id="path41" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath47">
+      <path
+         d="M 36,3180 H 736 V 35 H 36 Z"
+         id="path45" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath43-3">
+      <path
+         d="M 0,0 H 771 V 3216 H 0 Z"
+         id="path41-5" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath47-6">
+      <path
+         d="M 36,3180 H 736 V 35 H 36 Z"
+         id="path45-2" />
+    </clipPath>
+  </defs>
+  <g
+     id="g35"
+     transform="matrix(0.06885572,0,0,-0.06885517,78.182776,259.02478)">
+    <g
+       id="g37">
+      <g
+         id="g39" />
+      <g
+         id="g1291">
+        <g
+           clip-path="url(#clipPath43-3)"
+           id="g1289">
+          <g
+             id="g1287">
+            <g
+               clip-path="url(#clipPath47-6)"
+               id="g1285">
+              <path
+                 d="M 36,35 V 3180 H 736 V 35 Z"
+                 style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#ffffff;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path49" />
+              <path
+                 d="M 491.062,51.758 V 68.242 L 467.594,79.898 H 434.406 L 410.938,68.242 V 51.758 l 23.468,-11.656 h 33.188 z"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path51" />
+              <text
+                 transform="matrix(1,0,0,-1,432.5,56.398438)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text55"><tspan
+                   x="0 3.7380652 12.726222 20.972366 29.960522"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan53">input</tspan></text>
+              <path
+                 d="m 410,160 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path57" />
+              <text
+                 transform="matrix(1,0,0,-1,433,143.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text63"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan59">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan61">7x7+2(S)</tspan></text>
+              <path
+                 d="m 451,80.086 c 0,7.766 0,16.852 0,25.496"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path65" />
+              <path
+                 d="m 447.5,105.785 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path67" />
+              <path
+                 d="m 410,240 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path69" />
+              <text
+                 transform="matrix(1,0,0,-1,422,223.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text75"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan71">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan73">3x3+2(S)</tspan></text>
+              <path
+                 d="m 451,160.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path77" />
+              <path
+                 d="m 447.5,185.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path79" />
+              <path
+                 d="M 390,312 H 512 V 276 H 390 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path81" />
+              <text
+                 transform="matrix(1,0,0,-1,398,290.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text85"><tspan
+                   x="0 8.2461433 16.492287 23.226404 31.458548 35.196613 44.184769 52.444916 59.179031 67.411179 77.911354 86.157501 92.149605"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan83">LocalRespNorm</tspan></text>
+              <path
+                 d="m 451,240.391 c 0,7.882 0,16.847 0,25.16"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path87" />
+              <path
+                 d="m 447.5,265.602 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path89" />
+              <path
+                 d="m 409,392 h 84 v -44 h -84 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path91" />
+              <text
+                 transform="matrix(1,0,0,-1,433,375.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text97"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan93">Conv</tspan><tspan
+                   x="-15.999997 -6.9978399 1.2343035 10.236461 22.220669 31.222826 36.458916 46.217087"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan95">1x1+1(V)</tspan></text>
+              <path
+                 d="m 451,312.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path99" />
+              <path
+                 d="m 447.5,337.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path101" />
+              <path
+                 d="m 410,472 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path103" />
+              <text
+                 transform="matrix(1,0,0,-1,433,455.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text109"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan105">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan107">3x3+1(S)</tspan></text>
+              <path
+                 d="m 451,392.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path111" />
+              <path
+                 d="m 447.5,417.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path113" />
+              <path
+                 d="M 390,544 H 512 V 508 H 390 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path115" />
+              <text
+                 transform="matrix(1,0,0,-1,398,522.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text119"><tspan
+                   x="0 8.2461433 16.492287 23.226404 31.458548 35.196613 44.184769 52.444916 59.179031 67.411179 77.911354 86.157501 92.149605"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan117">LocalRespNorm</tspan></text>
+              <path
+                 d="m 451,472.391 c 0,7.882 0,16.847 0,25.16"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path121" />
+              <path
+                 d="m 447.5,497.602 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path123" />
+              <path
+                 d="m 410,624 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path125" />
+              <text
+                 transform="matrix(1,0,0,-1,422,607.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text131"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan127">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan129">3x3+2(S)</tspan></text>
+              <path
+                 d="m 451,544.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path133" />
+              <path
+                 d="m 447.5,569.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path135" />
+              <path
+                 d="m 260,784 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path137" />
+              <text
+                 transform="matrix(1,0,0,-1,283,767.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text143"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan139">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan141">1x1+1(S)</tspan></text>
+              <path
+                 d="M 409.73,619.047 C 390.043,628.773 367.289,642.531 351,660 c -18.777,20.137 -31.945,48.648 -40.039,70.41"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path145" />
+              <path
+                 d="m 307.648,729.285 -0.046,10.594 6.644,-8.254 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path147" />
+              <path
+                 d="m 360,704 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path149" />
+              <text
+                 transform="matrix(1,0,0,-1,383,687.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text155"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan151">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan153">1x1+1(S)</tspan></text>
+              <path
+                 d="m 437.07,624.285 c -5.199,8.32 -11.203,17.926 -16.8,26.883"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path157" />
+              <path
+                 d="m 417.184,649.5 -2.332,10.336 8.269,-6.625 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path159" />
+              <path
+                 d="m 460,704 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path161" />
+              <text
+                 transform="matrix(1,0,0,-1,483,687.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text167"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan163">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan165">1x1+1(S)</tspan></text>
+              <path
+                 d="m 464.93,624.285 c 5.199,8.32 11.203,17.926 16.8,26.883"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path169" />
+              <path
+                 d="m 478.879,653.211 8.269,6.625 -2.332,-10.336 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path171" />
+              <path
+                 d="m 560,704 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path173" />
+              <text
+                 transform="matrix(1,0,0,-1,572,687.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text179"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan175">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan177">3x3+1(S)</tspan></text>
+              <path
+                 d="m 492.387,624.07 c 18.113,9.664 39.531,21.086 58.535,31.223"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path181" />
+              <path
+                 d="M 549.277,658.383 559.75,660 552.574,652.207 Z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path183" />
+              <path
+                 d="M 398,856 H 504 V 820 H 398 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path185" />
+              <text
+                 transform="matrix(1,0,0,-1,405.5,834.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text189"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan187">DepthConcat</tspan></text>
+              <path
+                 d="m 342.387,782.969 c 19.851,10.058 43.668,22.125 63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path191" />
+              <path
+                 d="m 404.848,818.539 10.504,1.399 -7.34,-7.641 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path193" />
+              <path
+                 d="m 360,784 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path195" />
+              <text
+                 transform="matrix(1,0,0,-1,383,767.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text201"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan197">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan199">3x3+1(S)</tspan></text>
+              <path
+                 d="m 401,704.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path203" />
+              <path
+                 d="m 397.5,729.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path205" />
+              <path
+                 d="m 415.73,784.391 c 5.532,8.406 11.875,18.047 17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path207" />
+              <path
+                 d="m 430.477,813.172 8.418,6.43 -2.571,-10.278 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path209" />
+              <path
+                 d="m 460,784 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path211" />
+              <text
+                 transform="matrix(1,0,0,-1,483,767.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text217"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan213">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan215">5x5+1(S)</tspan></text>
+              <path
+                 d="m 501,704.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path219" />
+              <path
+                 d="m 497.5,729.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path221" />
+              <path
+                 d="m 486.27,784.391 c -5.532,8.406 -11.875,18.047 -17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path223" />
+              <path
+                 d="m 465.676,809.324 -2.571,10.278 8.418,-6.43 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path225" />
+              <path
+                 d="m 560,784 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path227" />
+              <text
+                 transform="matrix(1,0,0,-1,583,767.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text233"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan229">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan231">1x1+1(S)</tspan></text>
+              <path
+                 d="m 601,704.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path235" />
+              <path
+                 d="m 597.5,729.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path237" />
+              <path
+                 d="m 559.613,782.969 c -19.851,10.058 -43.668,22.125 -63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path239" />
+              <path
+                 d="m 493.988,812.297 -7.34,7.641 10.504,-1.399 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path241" />
+              <path
+                 d="m 260,1016 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path243" />
+              <text
+                 transform="matrix(1,0,0,-1,283,999.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text249"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan245">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan247">1x1+1(S)</tspan></text>
+              <path
+                 d="M 403.676,856.117 C 385.5,864.852 365.633,876.781 351,892 c -19.082,19.848 -32.223,48.387 -40.227,70.23"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path251" />
+              <path
+                 d="m 307.445,961.148 0.008,10.594 6.602,-8.289 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path253" />
+              <path
+                 d="m 360,936 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path255" />
+              <text
+                 transform="matrix(1,0,0,-1,383,919.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text261"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan257">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan259">1x1+1(S)</tspan></text>
+              <path
+                 d="m 439.152,856.012 c -5.34,8.117 -11.8,17.933 -17.875,27.164"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path263" />
+              <path
+                 d="m 418.195,881.492 -2.57,10.281 8.418,-6.433 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path265" />
+              <path
+                 d="m 460,936 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path267" />
+              <text
+                 transform="matrix(1,0,0,-1,483,919.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text273"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan269">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan271">1x1+1(S)</tspan></text>
+              <path
+                 d="m 462.848,856.012 c 5.34,8.117 11.8,17.933 17.875,27.164"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path275" />
+              <path
+                 d="m 477.957,885.34 8.418,6.433 -2.57,-10.281 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path277" />
+              <path
+                 d="m 560,936 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path279" />
+              <text
+                 transform="matrix(1,0,0,-1,572,919.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text285"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan281">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan283">3x3+1(S)</tspan></text>
+              <path
+                 d="m 486.547,856.012 c 19.168,9.711 43.144,21.859 64.191,32.523"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path287" />
+              <path
+                 d="m 549.363,891.762 10.504,1.398 -7.34,-7.644 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path289" />
+              <path
+                 d="m 398,1088 h 106 v -36 H 398 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path291" />
+              <text
+                 transform="matrix(1,0,0,-1,405.5,1066.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text295"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan293">DepthConcat</tspan></text>
+              <path
+                 d="m 342.387,1014.969 c 19.851,10.058 43.668,22.125 63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path297" />
+              <path
+                 d="m 404.848,1050.539 10.504,1.399 -7.34,-7.641 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path299" />
+              <path
+                 d="m 360,1016 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path301" />
+              <text
+                 transform="matrix(1,0,0,-1,383,999.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text307"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan303">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan305">3x3+1(S)</tspan></text>
+              <path
+                 d="m 401,936.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path309" />
+              <path
+                 d="m 397.5,961.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path311" />
+              <path
+                 d="m 415.73,1016.391 c 5.532,8.406 11.875,18.047 17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path313" />
+              <path
+                 d="m 430.477,1045.172 8.418,6.43 -2.571,-10.278 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path315" />
+              <path
+                 d="m 460,1016 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path317" />
+              <text
+                 transform="matrix(1,0,0,-1,483,999.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text323"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan319">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan321">5x5+1(S)</tspan></text>
+              <path
+                 d="m 501,936.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path325" />
+              <path
+                 d="m 497.5,961.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path327" />
+              <path
+                 d="m 486.27,1016.391 c -5.532,8.406 -11.875,18.047 -17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path329" />
+              <path
+                 d="m 465.676,1041.324 -2.571,10.278 8.418,-6.43 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path331" />
+              <path
+                 d="m 560,1016 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path333" />
+              <text
+                 transform="matrix(1,0,0,-1,583,999.39844)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text339"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan335">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan337">1x1+1(S)</tspan></text>
+              <path
+                 d="m 601,936.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path341" />
+              <path
+                 d="m 597.5,961.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path343" />
+              <path
+                 d="m 559.613,1014.969 c -19.851,10.058 -43.668,22.125 -63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path345" />
+              <path
+                 d="m 493.988,1044.297 -7.34,7.641 10.504,-1.399 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path347" />
+              <path
+                 d="m 410,1168 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path349" />
+              <text
+                 transform="matrix(1,0,0,-1,422,1151.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text355"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan351">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan353">3x3+2(S)</tspan></text>
+              <path
+                 d="m 451,1088.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path357" />
+              <path
+                 d="m 447.5,1113.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path359" />
+              <path
+                 d="m 260,1328 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path361" />
+              <text
+                 transform="matrix(1,0,0,-1,283,1311.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text367"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan363">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan365">1x1+1(S)</tspan></text>
+              <path
+                 d="m 409.73,1163.047 c -19.687,9.726 -42.441,23.484 -58.73,40.953 -18.777,20.137 -31.945,48.648 -40.039,70.41"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path369" />
+              <path
+                 d="m 307.648,1273.285 -0.046,10.594 6.644,-8.254 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path371" />
+              <path
+                 d="m 360,1248 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path373" />
+              <text
+                 transform="matrix(1,0,0,-1,383,1231.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text379"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan375">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan377">1x1+1(S)</tspan></text>
+              <path
+                 d="m 437.07,1168.285 c -5.199,8.32 -11.203,17.926 -16.8,26.883"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path381" />
+              <path
+                 d="m 417.184,1193.5 -2.332,10.336 8.269,-6.625 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path383" />
+              <path
+                 d="m 460,1248 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path385" />
+              <text
+                 transform="matrix(1,0,0,-1,483,1231.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text391"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan387">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan389">1x1+1(S)</tspan></text>
+              <path
+                 d="m 464.93,1168.285 c 5.199,8.32 11.203,17.926 16.8,26.883"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path393" />
+              <path
+                 d="m 478.879,1197.211 8.269,6.625 -2.332,-10.336 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path395" />
+              <path
+                 d="m 560,1248 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path397" />
+              <text
+                 transform="matrix(1,0,0,-1,572,1231.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text403"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan399">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan401">3x3+1(S)</tspan></text>
+              <path
+                 d="m 492.387,1168.07 c 18.113,9.664 39.531,21.086 58.535,31.223"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path405" />
+              <path
+                 d="m 549.277,1202.383 10.473,1.617 -7.176,-7.793 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path407" />
+              <path
+                 d="m 398,1400 h 106 v -36 H 398 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path409" />
+              <text
+                 transform="matrix(1,0,0,-1,405.5,1378.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text413"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan411">DepthConcat</tspan></text>
+              <path
+                 d="m 342.387,1326.969 c 19.851,10.058 43.668,22.125 63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path415" />
+              <path
+                 d="m 404.848,1362.539 10.504,1.399 -7.34,-7.641 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path417" />
+              <path
+                 d="m 360,1328 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path419" />
+              <text
+                 transform="matrix(1,0,0,-1,383,1311.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text425"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan421">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan423">3x3+1(S)</tspan></text>
+              <path
+                 d="m 401,1248.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path427" />
+              <path
+                 d="m 397.5,1273.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path429" />
+              <path
+                 d="m 415.73,1328.391 c 5.532,8.406 11.875,18.047 17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path431" />
+              <path
+                 d="m 430.477,1357.172 8.418,6.43 -2.571,-10.278 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path433" />
+              <path
+                 d="m 460,1328 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path435" />
+              <text
+                 transform="matrix(1,0,0,-1,483,1311.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text441"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan437">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan439">5x5+1(S)</tspan></text>
+              <path
+                 d="m 501,1248.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path443" />
+              <path
+                 d="m 497.5,1273.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path445" />
+              <path
+                 d="m 486.27,1328.391 c -5.532,8.406 -11.875,18.047 -17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path447" />
+              <path
+                 d="m 465.676,1353.324 -2.571,10.278 8.418,-6.43 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path449" />
+              <path
+                 d="m 560,1328 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path451" />
+              <text
+                 transform="matrix(1,0,0,-1,583,1311.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text457"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan453">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan455">1x1+1(S)</tspan></text>
+              <path
+                 d="m 601,1248.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path459" />
+              <path
+                 d="m 597.5,1273.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path461" />
+              <path
+                 d="m 559.613,1326.969 c -19.851,10.058 -43.668,22.125 -63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path463" />
+              <path
+                 d="m 493.988,1356.297 -7.34,7.641 10.504,-1.399 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path465" />
+              <path
+                 d="m 210,1560 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path467" />
+              <text
+                 transform="matrix(1,0,0,-1,233,1543.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text473"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan469">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan471">1x1+1(S)</tspan></text>
+              <path
+                 d="m 397.957,1390.75 c -31.301,7.488 -69.945,21.062 -96.957,45.25 -20.766,18.598 -33.844,47.754 -41.395,70.141"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path475" />
+              <path
+                 d="m 256.203,1505.297 0.317,10.59 6.355,-8.477 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path477" />
+              <path
+                 d="m 310,1480 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path479" />
+              <text
+                 transform="matrix(1,0,0,-1,333,1463.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text485"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan481">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan483">1x1+1(S)</tspan></text>
+              <path
+                 d="m 427.301,1400.012 c -11.559,8.785 -25.742,19.562 -38.731,29.433"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path487" />
+              <path
+                 d="m 386.09,1426.934 -5.844,8.839 10.082,-3.265 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path489" />
+              <path
+                 d="m 410,1480 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path491" />
+              <text
+                 transform="matrix(1,0,0,-1,433,1463.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text497"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan493">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan495">1x1+1(S)</tspan></text>
+              <path
+                 d="m 451,1400.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path499" />
+              <path
+                 d="m 447.5,1425.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path501" />
+              <path
+                 d="m 510,1480 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path503" />
+              <text
+                 transform="matrix(1,0,0,-1,522,1463.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text509"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan505">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan507">3x3+1(S)</tspan></text>
+              <path
+                 d="m 474.699,1400.012 c 11.559,8.785 25.742,19.562 38.731,29.433"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path511" />
+              <path
+                 d="m 511.672,1432.508 10.082,3.265 -5.844,-8.839 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path513" />
+              <path
+                 d="m 610,1480 h 100 v -44 H 610 Z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path515" />
+              <text
+                 transform="matrix(1,0,0,-1,617.5,1463.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text521"><tspan
+                   x="0 9.0021572 17.234301 25.480444 31.486549 39.718693 47.964836 56.210979 64.457123 72.68927 80.93541"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan517">AveragePool</tspan><tspan
+                   x="8.4999962 17.502153 25.734297 34.736454 46.720661 55.72282 60.958912 70.717079"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan519">5x5+3(V)</tspan></text>
+              <path
+                 d="m 501.738,1400.105 c 26.813,9.602 60.496,21.727 98.352,35.575"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path523" />
+              <path
+                 d="m 599.207,1439.086 10.594,0.152 -8.184,-6.726 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path525" />
+              <path
+                 d="m 318,1632 h 106 v -36 H 318 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path527" />
+              <text
+                 transform="matrix(1,0,0,-1,325.5,1610.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text531"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan529">DepthConcat</tspan></text>
+              <path
+                 d="m 286.031,1560.188 c 14.922,9.449 32.348,20.484 47.524,30.097"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path533" />
+              <path
+                 d="m 331.871,1593.359 10.32,2.395 -6.574,-8.309 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path535" />
+              <path
+                 d="m 310,1560 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path537" />
+              <text
+                 transform="matrix(1,0,0,-1,333,1543.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text543"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan539">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan541">3x3+1(S)</tspan></text>
+              <path
+                 d="m 351,1480.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path545" />
+              <path
+                 d="m 347.5,1505.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path547" />
+              <path
+                 d="m 356.891,1560.391 c 2.097,7.968 4.488,17.047 6.695,25.437"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path549" />
+              <path
+                 d="m 360.23,1586.824 5.93,8.778 0.84,-10.559 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path551" />
+              <path
+                 d="m 410,1560 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path553" />
+              <text
+                 transform="matrix(1,0,0,-1,433,1543.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text559"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan555">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan557">5x5+1(S)</tspan></text>
+              <path
+                 d="m 451,1480.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path561" />
+              <path
+                 d="m 447.5,1505.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path563" />
+              <path
+                 d="m 427.43,1560.391 c -9.383,8.914 -20.227,19.214 -29.883,28.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path565" />
+              <path
+                 d="m 394.945,1586.426 -4.84,9.426 9.661,-4.352 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path567" />
+              <path
+                 d="m 510,1560 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path569" />
+              <text
+                 transform="matrix(1,0,0,-1,533,1543.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text575"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan571">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan573">1x1+1(S)</tspan></text>
+              <path
+                 d="m 551,1480.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path577" />
+              <path
+                 d="m 547.5,1505.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path579" />
+              <path
+                 d="m 509.828,1556.195 c -2.984,1.297 -5.949,2.575 -8.828,3.805 -25.082,10.727 -53.008,22.363 -76.527,32.082"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path581" />
+              <path
+                 d="m 422.934,1588.93 -7.911,7.05 10.579,-0.578 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path583" />
+              <path
+                 d="m 150,1792 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path585" />
+              <text
+                 transform="matrix(1,0,0,-1,173,1775.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text591"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan587">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan589">1x1+1(S)</tspan></text>
+              <path
+                 d="M 317.688,1626.629 C 292.023,1634.906 262.281,1648 241,1668 c -20.188,18.973 -33.277,47.84 -40.977,70.027"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path593" />
+              <path
+                 d="m 196.645,1737.098 0.21,10.593 6.442,-8.414 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path595" />
+              <path
+                 d="m 250,1712 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path597" />
+              <text
+                 transform="matrix(1,0,0,-1,273,1695.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text603"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan599">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan601">1x1+1(S)</tspan></text>
+              <path
+                 d="m 352.043,1632.012 c -9.074,8.617 -20.164,19.152 -30.391,28.871"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path605" />
+              <path
+                 d="m 319.238,1658.348 -4.84,9.425 9.661,-4.351 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path607" />
+              <path
+                 d="m 350,1712 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path609" />
+              <text
+                 transform="matrix(1,0,0,-1,373,1695.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text615"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan611">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan613">1x1+1(S)</tspan></text>
+              <path
+                 d="m 375.738,1632.012 c 2.051,7.781 4.508,17.125 6.848,26.019"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path617" />
+              <path
+                 d="m 379.219,1658.992 5.933,8.781 0.836,-10.562 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path619" />
+              <path
+                 d="m 450,1712 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path621" />
+              <text
+                 transform="matrix(1,0,0,-1,462,1695.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text627"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan623">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan625">3x3+1(S)</tspan></text>
+              <path
+                 d="m 399.438,1632.012 c 14.269,9.035 31.867,20.179 47.808,30.277"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path629" />
+              <path
+                 d="m 445.582,1665.379 10.32,2.394 -6.574,-8.308 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path631" />
+              <path
+                 d="m 288,1866 h 106 v -36 H 288 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path633" />
+              <text
+                 transform="matrix(1,0,0,-1,295.5,1844.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text637"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan635">DepthConcat</tspan></text>
+              <path
+                 d="m 232.387,1791.52 c 20.152,10.48 44.39,23.082 64.847,33.722"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path639" />
+              <path
+                 d="m 295.855,1828.469 10.489,1.508 -7.258,-7.719 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path641" />
+              <path
+                 d="m 250,1792 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path643" />
+              <text
+                 transform="matrix(1,0,0,-1,273,1775.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text649"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan645">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan647">3x3+1(S)</tspan></text>
+              <path
+                 d="m 291,1712.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path651" />
+              <path
+                 d="m 287.5,1737.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path653" />
+              <path
+                 d="m 305.195,1792.145 c 5.774,9.007 12.504,19.507 18.559,28.953"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path655" />
+              <path
+                 d="m 320.957,1823.219 8.344,6.531 -2.449,-10.309 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path657" />
+              <path
+                 d="m 350,1792 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path659" />
+              <text
+                 transform="matrix(1,0,0,-1,373,1775.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text665"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan661">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan663">5x5+1(S)</tspan></text>
+              <path
+                 d="m 391,1712.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path667" />
+              <path
+                 d="m 387.5,1737.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path669" />
+              <path
+                 d="m 376.805,1792.145 c -5.774,9.007 -12.504,19.507 -18.559,28.953"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path671" />
+              <path
+                 d="m 355.148,1819.441 -2.449,10.309 8.344,-6.531 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path673" />
+              <path
+                 d="m 450,1792 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path675" />
+              <text
+                 transform="matrix(1,0,0,-1,473,1775.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text681"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan677">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan679">1x1+1(S)</tspan></text>
+              <path
+                 d="m 491,1712.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path683" />
+              <path
+                 d="m 487.5,1737.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path685" />
+              <path
+                 d="m 449.613,1791.52 c -20.152,10.48 -44.39,23.082 -64.847,33.722"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path687" />
+              <path
+                 d="m 382.914,1822.258 -7.258,7.719 10.489,-1.508 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path689" />
+              <path
+                 d="m 150,2028 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path691" />
+              <text
+                 transform="matrix(1,0,0,-1,173,2011.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text697"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan693">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan695">1x1+1(S)</tspan></text>
+              <path
+                 d="M 295.711,1866.109 C 277,1875.301 256.184,1887.961 241,1904 c -18.93,19.996 -32.082,48.52 -40.133,70.32"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path699" />
+              <path
+                 d="m 197.547,1973.215 -0.02,10.597 6.621,-8.269 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path701" />
+              <path
+                 d="m 250,1948 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path703" />
+              <text
+                 transform="matrix(1,0,0,-1,273,1931.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text709"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan705">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan707">1x1+1(S)</tspan></text>
+              <path
+                 d="m 329.402,1866.09 c -5.578,8.703 -12.418,19.375 -18.773,29.293"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path711" />
+              <path
+                 d="m 307.66,1893.523 -2.449,10.309 8.344,-6.531 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path713" />
+              <path
+                 d="m 350,1948 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path715" />
+              <text
+                 transform="matrix(1,0,0,-1,373,1931.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text721"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan717">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan719">1x1+1(S)</tspan></text>
+              <path
+                 d="m 352.598,1866.09 c 5.578,8.703 12.418,19.375 18.773,29.293"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path723" />
+              <path
+                 d="m 368.445,1897.301 8.344,6.531 -2.449,-10.309 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path725" />
+              <path
+                 d="m 450,1948 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path727" />
+              <text
+                 transform="matrix(1,0,0,-1,462,1931.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text733"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan729">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan731">3x3+1(S)</tspan></text>
+              <path
+                 d="m 375.789,1866.09 c 19.313,10.043 43.672,22.711 65.012,33.808"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path735" />
+              <path
+                 d="m 439.254,1903.035 10.484,1.508 -7.258,-7.719 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path737" />
+              <path
+                 d="m 288,2100 h 106 v -36 H 288 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path739" />
+              <text
+                 transform="matrix(1,0,0,-1,295.5,2078.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text743"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan741">DepthConcat</tspan></text>
+              <path
+                 d="m 232.387,2026.969 c 19.851,10.058 43.668,22.125 63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path745" />
+              <path
+                 d="m 294.848,2062.539 10.504,1.399 -7.34,-7.641 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path747" />
+              <path
+                 d="m 250,2028 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path749" />
+              <text
+                 transform="matrix(1,0,0,-1,273,2011.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text755"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan751">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan753">3x3+1(S)</tspan></text>
+              <path
+                 d="m 291,1948.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path757" />
+              <path
+                 d="m 287.5,1973.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path759" />
+              <path
+                 d="m 305.73,2028.391 c 5.532,8.406 11.875,18.047 17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path761" />
+              <path
+                 d="m 320.477,2057.172 8.418,6.43 -2.571,-10.278 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path763" />
+              <path
+                 d="m 350,2028 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path765" />
+              <text
+                 transform="matrix(1,0,0,-1,373,2011.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text771"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan767">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan769">5x5+1(S)</tspan></text>
+              <path
+                 d="m 391,1948.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path773" />
+              <path
+                 d="m 387.5,1973.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path775" />
+              <path
+                 d="m 376.27,2028.391 c -5.532,8.406 -11.875,18.047 -17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path777" />
+              <path
+                 d="m 355.676,2053.324 -2.571,10.278 8.418,-6.43 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path779" />
+              <path
+                 d="m 450,2028 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path781" />
+              <text
+                 transform="matrix(1,0,0,-1,473,2011.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text787"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan783">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan785">1x1+1(S)</tspan></text>
+              <path
+                 d="m 491,1948.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path789" />
+              <path
+                 d="m 487.5,1973.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path791" />
+              <path
+                 d="m 449.613,2026.969 c -19.851,10.058 -43.668,22.125 -63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path793" />
+              <path
+                 d="m 383.988,2056.297 -7.34,7.641 10.504,-1.399 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path795" />
+              <path
+                 d="m 100,2260 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path797" />
+              <text
+                 transform="matrix(1,0,0,-1,123,2243.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text803"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan799">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan801">1x1+1(S)</tspan></text>
+              <path
+                 d="m 287.957,2090.75 c -31.301,7.488 -69.945,21.062 -96.957,45.25 -20.766,18.598 -33.844,47.754 -41.395,70.141"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path805" />
+              <path
+                 d="m 146.203,2205.297 0.317,10.59 6.355,-8.477 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path807" />
+              <path
+                 d="m 200,2180 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path809" />
+              <text
+                 transform="matrix(1,0,0,-1,223,2163.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text815"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan811">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan813">1x1+1(S)</tspan></text>
+              <path
+                 d="m 317.301,2100.012 c -11.559,8.785 -25.742,19.562 -38.731,29.433"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path817" />
+              <path
+                 d="m 276.09,2126.934 -5.844,8.839 10.082,-3.265 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path819" />
+              <path
+                 d="m 300,2180 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path821" />
+              <text
+                 transform="matrix(1,0,0,-1,323,2163.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text827"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan823">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan825">1x1+1(S)</tspan></text>
+              <path
+                 d="m 341,2100.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path829" />
+              <path
+                 d="m 337.5,2125.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path831" />
+              <path
+                 d="m 400,2180 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path833" />
+              <text
+                 transform="matrix(1,0,0,-1,412,2163.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text839"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan835">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan837">3x3+1(S)</tspan></text>
+              <path
+                 d="m 364.699,2100.012 c 11.559,8.785 25.742,19.562 38.731,29.433"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path841" />
+              <path
+                 d="m 401.672,2132.508 10.082,3.265 -5.844,-8.839 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path843" />
+              <path
+                 d="m 500,2180 h 100 v -44 H 500 Z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path845" />
+              <text
+                 transform="matrix(1,0,0,-1,507.5,2163.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text851"><tspan
+                   x="0 9.0021572 17.234301 25.480444 31.486549 39.718693 47.964836 56.210979 64.457123 72.68927 80.93541"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan847">AveragePool</tspan><tspan
+                   x="8.4999962 17.502153 25.734297 34.736454 46.720661 55.72282 60.958912 70.717079"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan849">5x5+3(V)</tspan></text>
+              <path
+                 d="m 391.738,2100.105 c 26.813,9.602 60.496,21.727 98.352,35.575"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path853" />
+              <path
+                 d="m 489.207,2139.086 10.594,0.152 -8.184,-6.726 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path855" />
+              <path
+                 d="m 208,2332 h 106 v -36 H 208 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path857" />
+              <text
+                 transform="matrix(1,0,0,-1,215.5,2310.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text861"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan859">DepthConcat</tspan></text>
+              <path
+                 d="m 176.031,2260.188 c 14.922,9.449 32.348,20.484 47.524,30.097"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path863" />
+              <path
+                 d="m 221.871,2293.359 10.32,2.395 -6.574,-8.309 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path865" />
+              <path
+                 d="m 200,2260 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path867" />
+              <text
+                 transform="matrix(1,0,0,-1,223,2243.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text873"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan869">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan871">3x3+1(S)</tspan></text>
+              <path
+                 d="m 241,2180.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path875" />
+              <path
+                 d="m 237.5,2205.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path877" />
+              <path
+                 d="m 246.891,2260.391 c 2.097,7.968 4.488,17.047 6.695,25.437"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path879" />
+              <path
+                 d="m 250.23,2286.824 5.93,8.778 0.84,-10.559 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path881" />
+              <path
+                 d="m 300,2260 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path883" />
+              <text
+                 transform="matrix(1,0,0,-1,323,2243.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text889"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan885">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan887">5x5+1(S)</tspan></text>
+              <path
+                 d="m 341,2180.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path891" />
+              <path
+                 d="m 337.5,2205.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path893" />
+              <path
+                 d="m 317.43,2260.391 c -9.383,8.914 -20.227,19.214 -29.883,28.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path895" />
+              <path
+                 d="m 284.945,2286.426 -4.84,9.426 9.661,-4.352 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path897" />
+              <path
+                 d="m 400,2260 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path899" />
+              <text
+                 transform="matrix(1,0,0,-1,423,2243.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text905"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan901">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan903">1x1+1(S)</tspan></text>
+              <path
+                 d="m 441,2180.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path907" />
+              <path
+                 d="m 437.5,2205.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path909" />
+              <path
+                 d="m 399.828,2256.195 c -2.984,1.297 -5.949,2.575 -8.828,3.805 -25.082,10.727 -53.008,22.363 -76.527,32.082"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path911" />
+              <path
+                 d="m 312.934,2288.93 -7.911,7.05 10.579,-0.578 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path913" />
+              <path
+                 d="m 220,2412 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path915" />
+              <text
+                 transform="matrix(1,0,0,-1,232,2395.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text921"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan917">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan919">3x3+2(S)</tspan></text>
+              <path
+                 d="m 261,2332.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path923" />
+              <path
+                 d="m 257.5,2357.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path925" />
+              <path
+                 d="m 40,2572 h 82 v -44 H 40 Z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path927" />
+              <text
+                 transform="matrix(1,0,0,-1,63,2555.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text933"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan929">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan931">1x1+1(S)</tspan></text>
+              <path
+                 d="m 219.852,2400.328 c -27.926,8.774 -64.125,23.824 -88.852,47.672 -19.941,19.234 -33.055,48.074 -40.828,70.188"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path935" />
+              <path
+                 d="m 86.805,2517.219 0.168,10.593 6.476,-8.382 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path937" />
+              <path
+                 d="m 140,2492 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path939" />
+              <text
+                 transform="matrix(1,0,0,-1,163,2475.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text945"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan941">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan943">1x1+1(S)</tspan></text>
+              <path
+                 d="m 238.715,2412.285 c -8.754,8.754 -18.93,18.93 -28.274,28.274"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path947" />
+              <path
+                 d="m 207.762,2438.289 -4.598,9.547 9.547,-4.598 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path949" />
+              <path
+                 d="m 240,2492 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path951" />
+              <text
+                 transform="matrix(1,0,0,-1,263,2475.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text957"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan953">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan955">1x1+1(S)</tspan></text>
+              <path
+                 d="m 266.57,2412.285 c 1.996,7.973 4.282,17.129 6.442,25.758"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path959" />
+              <path
+                 d="m 269.637,2438.984 5.82,8.852 0.973,-10.551 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path961" />
+              <path
+                 d="m 340,2492 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path963" />
+              <text
+                 transform="matrix(1,0,0,-1,352,2475.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text969"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan965">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan967">3x3+1(S)</tspan></text>
+              <path
+                 d="m 294.109,2412.07 c 14.032,9.36 30.543,20.364 45.379,30.254"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path971" />
+              <path
+                 d="M 337.738,2445.363 348,2448 l -6.379,-8.461 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path973" />
+              <path
+                 d="m 178,2644 h 106 v -36 H 178 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path975" />
+              <text
+                 transform="matrix(1,0,0,-1,185.5,2622.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text979"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan977">DepthConcat</tspan></text>
+              <path
+                 d="m 122.387,2570.969 c 19.851,10.058 43.668,22.125 63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path981" />
+              <path
+                 d="m 184.848,2606.539 10.504,1.399 -7.34,-7.641 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path983" />
+              <path
+                 d="m 140,2572 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path985" />
+              <text
+                 transform="matrix(1,0,0,-1,163,2555.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text991"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan987">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan989">3x3+1(S)</tspan></text>
+              <path
+                 d="m 181,2492.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path993" />
+              <path
+                 d="m 177.5,2517.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path995" />
+              <path
+                 d="m 195.73,2572.391 c 5.532,8.406 11.875,18.047 17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path997" />
+              <path
+                 d="m 210.477,2601.172 8.418,6.43 -2.571,-10.278 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path999" />
+              <path
+                 d="m 240,2572 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1001" />
+              <text
+                 transform="matrix(1,0,0,-1,263,2555.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1007"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1003">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1005">5x5+1(S)</tspan></text>
+              <path
+                 d="m 281,2492.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1009" />
+              <path
+                 d="m 277.5,2517.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1011" />
+              <path
+                 d="m 266.27,2572.391 c -5.532,8.406 -11.875,18.047 -17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1013" />
+              <path
+                 d="m 245.676,2597.324 -2.571,10.278 8.418,-6.43 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1015" />
+              <path
+                 d="m 340,2572 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1017" />
+              <text
+                 transform="matrix(1,0,0,-1,363,2555.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1023"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1019">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1021">1x1+1(S)</tspan></text>
+              <path
+                 d="m 381,2492.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1025" />
+              <path
+                 d="m 377.5,2517.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1027" />
+              <path
+                 d="m 339.613,2570.969 c -19.851,10.058 -43.668,22.125 -63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1029" />
+              <path
+                 d="m 273.988,2600.297 -7.34,7.641 10.504,-1.399 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1031" />
+              <path
+                 d="m 40,2804 h 82 v -44 H 40 Z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1033" />
+              <text
+                 transform="matrix(1,0,0,-1,63,2787.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1039"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1035">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1037">1x1+1(S)</tspan></text>
+              <path
+                 d="M 183.676,2644.117 C 165.5,2652.852 145.633,2664.781 131,2680 c -19.082,19.848 -32.223,48.387 -40.227,70.23"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1041" />
+              <path
+                 d="m 87.445,2749.148 0.008,10.594 6.602,-8.289 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1043" />
+              <path
+                 d="m 140,2724 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1045" />
+              <text
+                 transform="matrix(1,0,0,-1,163,2707.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1051"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1047">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1049">1x1+1(S)</tspan></text>
+              <path
+                 d="m 219.152,2644.012 c -5.34,8.117 -11.8,17.933 -17.875,27.164"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1053" />
+              <path
+                 d="m 198.195,2669.492 -2.57,10.281 8.418,-6.433 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1055" />
+              <path
+                 d="m 240,2724 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1057" />
+              <text
+                 transform="matrix(1,0,0,-1,263,2707.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1063"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1059">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1061">1x1+1(S)</tspan></text>
+              <path
+                 d="m 242.848,2644.012 c 5.34,8.117 11.8,17.933 17.875,27.164"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1065" />
+              <path
+                 d="m 257.957,2673.34 8.418,6.433 -2.57,-10.281 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1067" />
+              <path
+                 d="m 340,2724 h 82 v -44 h -82 z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1069" />
+              <text
+                 transform="matrix(1,0,0,-1,352,2707.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1075"><tspan
+                   x="0 11.984209 20.230352 28.462496 36.722641 44.954784 53.186928"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1071">MaxPool</tspan><tspan
+                   x="-4.5000005 4.5021563 12.7343 21.736456 33.720665 42.722824 47.958916 56.947071"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1073">3x3+1(S)</tspan></text>
+              <path
+                 d="m 266.547,2644.012 c 19.168,9.711 43.144,21.859 64.191,32.523"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1077" />
+              <path
+                 d="m 329.363,2679.762 10.504,1.398 -7.34,-7.644 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1079" />
+              <path
+                 d="m 178,2876 h 106 v -36 H 178 Z"
+                 style="fill:#0f9d58;fill-opacity:1;fill-rule:nonzero;stroke:#0f9d58;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1081" />
+              <text
+                 transform="matrix(1,0,0,-1,185.5,2854.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1085"><tspan
+                   x="0 11.256196 19.50234 27.734484 33.740589 42.728745 52.472916 60.705059 69.693214 76.44133 84.673477"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1083">DepthConcat</tspan></text>
+              <path
+                 d="m 122.387,2802.969 c 19.851,10.058 43.668,22.125 63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1087" />
+              <path
+                 d="m 184.848,2838.539 10.504,1.399 -7.34,-7.641 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1089" />
+              <path
+                 d="m 140,2804 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1091" />
+              <text
+                 transform="matrix(1,0,0,-1,163,2787.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1097"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1093">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1095">3x3+1(S)</tspan></text>
+              <path
+                 d="m 181,2724.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1099" />
+              <path
+                 d="m 177.5,2749.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1101" />
+              <path
+                 d="m 195.73,2804.391 c 5.532,8.406 11.875,18.047 17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1103" />
+              <path
+                 d="m 210.477,2833.172 8.418,6.43 -2.571,-10.278 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1105" />
+              <path
+                 d="m 240,2804 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1107" />
+              <text
+                 transform="matrix(1,0,0,-1,263,2787.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1113"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1109">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1111">5x5+1(S)</tspan></text>
+              <path
+                 d="m 281,2724.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1115" />
+              <path
+                 d="m 277.5,2749.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1117" />
+              <path
+                 d="m 266.27,2804.391 c -5.532,8.406 -11.875,18.047 -17.641,26.816"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1119" />
+              <path
+                 d="m 245.676,2829.324 -2.571,10.278 8.418,-6.43 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1121" />
+              <path
+                 d="m 340,2804 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1123" />
+              <text
+                 transform="matrix(1,0,0,-1,363,2787.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1129"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1125">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1127">1x1+1(S)</tspan></text>
+              <path
+                 d="m 381,2724.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1131" />
+              <path
+                 d="m 377.5,2749.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1133" />
+              <path
+                 d="m 339.613,2802.969 c -19.851,10.058 -43.668,22.125 -63.929,32.39"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1135" />
+              <path
+                 d="m 273.988,2832.297 -7.34,7.641 10.504,-1.399 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1137" />
+              <path
+                 d="m 181,2956 h 100 v -44 H 181 Z"
+                 style="fill:#db4437;fill-opacity:1;fill-rule:nonzero;stroke:#db4437;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1139" />
+              <text
+                 transform="matrix(1,0,0,-1,188.5,2939.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1145"><tspan
+                   x="0 9.0021572 17.234301 25.480444 31.486549 39.718693 47.964836 56.210979 64.457123 72.68927 80.93541"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1141">AveragePool</tspan><tspan
+                   x="8.4999962 17.502153 25.734297 34.736454 46.720661 55.72282 60.958912 70.717079"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1143">7x7+1(V)</tspan></text>
+              <path
+                 d="m 231,2876.012 c 0,7.699 0,16.926 0,25.73"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1147" />
+              <path
+                 d="m 227.5,2901.773 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1149" />
+              <path
+                 d="m 204,3028 h 54 v -36 h -54 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1151" />
+              <text
+                 transform="matrix(1,0,0,-1,221.5,3006.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1155"><tspan
+                   x="0 8.2461433"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1153">FC</tspan></text>
+              <path
+                 d="m 231,2956.391 c 0,7.882 0,16.847 0,25.16"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1157" />
+              <path
+                 d="m 227.5,2981.602 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1159" />
+              <path
+                 d="m 619,1560 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1161" />
+              <text
+                 transform="matrix(1,0,0,-1,642,1543.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1167"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1163">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1165">1x1+1(S)</tspan></text>
+              <path
+                 d="m 660,1480.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1169" />
+              <path
+                 d="m 656.5,1505.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1171" />
+              <path
+                 d="m 633,1632 h 54 v -36 h -54 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1173" />
+              <text
+                 transform="matrix(1,0,0,-1,650.5,1610.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1177"><tspan
+                   x="0 8.2461433"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1175">FC</tspan></text>
+              <path
+                 d="m 660,1560.391 c 0,7.882 0,16.847 0,25.16"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1179" />
+              <path
+                 d="m 656.5,1585.602 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1181" />
+              <path
+                 d="m 633,1708 h 54 v -36 h -54 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1183" />
+              <text
+                 transform="matrix(1,0,0,-1,650.5,1686.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1187"><tspan
+                   x="0 8.2461433"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1185">FC</tspan></text>
+              <path
+                 d="m 660,1632.012 c 0,8.832 0,19.679 0,29.593"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1189" />
+              <path
+                 d="m 656.5,1661.855 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1191" />
+              <path
+                 d="m 589,1788 h 142 v -36 H 589 Z"
+                 style="fill:#f4b400;fill-opacity:1;fill-rule:nonzero;stroke:#f4b400;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1193" />
+              <text
+                 transform="matrix(1,0,0,-1,596.5,1766.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1197"><tspan
+                   x="0 8.9881563 17.234301 21.728378 27.720484 40.474705 48.706848 56.952991 66.697159 73.445282 79.437386 83.175453 91.421593 99.65374 105.65984 109.3979 117.63005"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1195">SoftmaxActivation</tspan></text>
+              <path
+                 d="m 660,1708.152 c 0,9.922 0,22.43 0,33.598"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1199" />
+              <path
+                 d="m 656.5,1741.918 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1201" />
+              <path
+                 d="m 721.23,1839.758 v 16.484 l -35.867,11.656 h -50.726 l -35.867,-11.656 v -16.484 l 35.867,-11.656 h 50.726 z"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1203" />
+              <text
+                 transform="matrix(1,0,0,-1,628,1844.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1207"><tspan
+                   x="0 6.7341175 14.980261 19.474339 25.466444 38.220665 46.466808 54.698952"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1205">softmax0</tspan></text>
+              <path
+                 d="m 660,1788.09 c 0,8.887 0,19.824 0,29.914"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1209" />
+              <path
+                 d="m 656.5,1818.09 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1211" />
+              <path
+                 d="m 509,2260 h 82 v -44 h -82 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1213" />
+              <text
+                 transform="matrix(1,0,0,-1,532,2243.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1219"><tspan
+                   x="0 9.7441702 17.990314 26.97847"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1215">Conv</tspan><tspan
+                   x="-15.500006 -6.4978495 1.7342942 10.736451 22.720659 31.722816 36.958908 45.947063"
+                   y="18.000002"
+                   sodipodi:role="line"
+                   id="tspan1217">1x1+1(S)</tspan></text>
+              <path
+                 d="m 550,2180.285 c 0,7.887 0,16.93 0,25.477"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1221" />
+              <path
+                 d="m 546.5,2205.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1223" />
+              <path
+                 d="m 523,2332 h 54 v -36 h -54 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1225" />
+              <text
+                 transform="matrix(1,0,0,-1,540.5,2310.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1229"><tspan
+                   x="0 8.2461433"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1227">FC</tspan></text>
+              <path
+                 d="m 550,2260.391 c 0,7.882 0,16.847 0,25.16"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1231" />
+              <path
+                 d="m 546.5,2285.602 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1233" />
+              <path
+                 d="m 523,2408 h 54 v -36 h -54 z"
+                 style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:#4285f4;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1235" />
+              <text
+                 transform="matrix(1,0,0,-1,540.5,2386.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1239"><tspan
+                   x="0 8.2461433"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1237">FC</tspan></text>
+              <path
+                 d="m 550,2332.012 c 0,8.832 0,19.679 0,29.593"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1241" />
+              <path
+                 d="m 546.5,2361.855 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1243" />
+              <path
+                 d="m 479,2488 h 142 v -36 H 479 Z"
+                 style="fill:#f4b400;fill-opacity:1;fill-rule:nonzero;stroke:#f4b400;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1245" />
+              <text
+                 transform="matrix(1,0,0,-1,486.5,2466.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1249"><tspan
+                   x="0 8.9881563 17.234301 21.728378 27.720484 40.474705 48.706848 56.952991 66.697159 73.445282 79.437386 83.175453 91.421593 99.65374 105.65984 109.3979 117.63005"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1247">SoftmaxActivation</tspan></text>
+              <path
+                 d="m 550,2408.152 c 0,9.922 0,22.43 0,33.598"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1251" />
+              <path
+                 d="m 546.5,2441.918 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1253" />
+              <path
+                 d="m 611.23,2541.758 v 16.484 l -35.867,11.656 h -50.726 l -35.867,-11.656 v -16.484 l 35.867,-11.656 h 50.726 z"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1255" />
+              <text
+                 transform="matrix(1,0,0,-1,518,2546.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1259"><tspan
+                   x="0 6.7341175 14.980261 19.474339 25.466444 38.220665 46.466808 54.698952"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1257">softmax1</tspan></text>
+              <path
+                 d="m 550,2488.152 c 0,9.336 0,20.961 0,31.606"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1261" />
+              <path
+                 d="m 546.5,2519.953 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1263" />
+              <path
+                 d="m 160,3100 h 142 v -36 H 160 Z"
+                 style="fill:#f4b400;fill-opacity:1;fill-rule:nonzero;stroke:#f4b400;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1265" />
+              <text
+                 transform="matrix(1,0,0,-1,167.5,3078.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1269"><tspan
+                   x="0 8.9881563 17.234301 21.728378 27.720484 40.474705 48.706848 56.952991 66.697159 73.445282 79.437386 83.175453 91.421593 99.65374 105.65984 109.3979 117.63005"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1267">SoftmaxActivation</tspan></text>
+              <path
+                 d="m 231,3028.168 c 0,7.699 0,16.859 0,25.414"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1271" />
+              <path
+                 d="m 227.5,3053.586 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1273" />
+              <path
+                 d="m 292.23,3147.758 v 16.484 l -35.867,11.656 h -50.726 l -35.867,-11.656 v -16.484 l 35.867,-11.656 h 50.726 z"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1275" />
+              <text
+                 transform="matrix(1,0,0,-1,199,3152.3984)"
+                 style="font-variant:normal;font-weight:normal;font-size:14.0002px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                 id="text1279"><tspan
+                   x="0 6.7341175 14.980261 19.474339 25.466444 38.220665 46.466808 54.698952"
+                   y="0"
+                   sodipodi:role="line"
+                   id="tspan1277">softmax2</tspan></text>
+              <path
+                 d="m 231,3100.293 c 0,7.668 0,16.789 0,25.41"
+                 style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1281" />
+              <path
+                 d="m 227.5,3125.836 3.5,10 3.5,-10 z"
+                 style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                 id="path1283" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Layer 1"
+     style="opacity:0" />
+</svg>
