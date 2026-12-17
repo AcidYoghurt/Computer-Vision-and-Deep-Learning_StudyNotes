@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 760" width="560" height="760">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#111111"/>
+    </marker>
+    <style>
+      .label { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 14px; fill: #111111; text-anchor: middle; dominant-baseline: central; }
+      .label-sm { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; fill: #111111; text-anchor: middle; dominant-baseline: central; }
+      .ext-label { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 15px; fill: #222222; text-anchor: middle; dominant-baseline: central; }
+      .nx-label { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16px; fill: #222222; text-anchor: middle; dominant-baseline: central; }
+      .box { stroke: #111111; stroke-width: 1.5; rx: 6; ry: 6; }
+      .group-box { fill: #f3f3f3; stroke: #111111; stroke-width: 1.6; rx: 14; ry: 14; }
+      .wire { fill: none; stroke: #111111; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-arrow { fill: none; stroke: #111111; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="560" height="760" fill="#ffffff"/>
+
+  <!-- ================= ENCODER (LEFT) ================= -->
+  <rect x="65" y="275" width="185" height="275" class="group-box"/>
+  <text x="38" y="412" class="nx-label">N×</text>
+
+  <!-- Encoder: Multi-Head Attention -->
+  <rect x="108" y="455" width="120" height="44" fill="#fce5cd" class="box"/>
+  <text x="168" y="470" class="label-sm">Multi-Head</text>
+  <text x="168" y="486" class="label-sm">Attention</text>
+
+  <!-- Encoder: Add & Norm (bottom) -->
+  <rect x="108" y="421" width="120" height="24" fill="#fff2cc" class="box"/>
+  <text x="168" y="433" class="label-sm">Add &amp; Norm</text>
+
+  <!-- Encoder: Feed Forward -->
+  <rect x="108" y="340" width="120" height="44" fill="#cfe2f3" class="box"/>
+  <text x="168" y="355" class="label-sm">Feed</text>
+  <text x="168" y="371" class="label-sm">Forward</text>
+
+  <!-- Encoder: Add & Norm (top) -->
+  <rect x="108" y="306" width="120" height="24" fill="#fff2cc" class="box"/>
+  <text x="168" y="318" class="label-sm">Add &amp; Norm</text>
+
+  <!-- Encoder Inputs & Embedding -->
+  <text x="168" y="715" class="ext-label">Inputs</text>
+  <path d="M 168 700 L 168 672" class="wire-arrow"/>
+
+  <rect x="108" y="620" width="120" height="44" fill="#f4cccc" class="box"/>
+  <text x="168" y="635" class="label-sm">Input</text>
+  <text x="168" y="651" class="label-sm">Embedding</text>
+
+  <!-- Encoder Positional Encoding & Add (+) -->
+  <path d="M 168 620 L 168 594" class="wire-arrow"/>
+  <circle cx="168" cy="582" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <path d="M 163 582 L 173 582 M 168 577 L 168 587" stroke="#111111" stroke-width="1.5"/>
+
+  <circle cx="122" cy="582" r="15" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <path d="M 111 582 C 114.5 572, 118.5 572, 122 582 C 125.5 592, 129.5 592, 133 582" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <path d="M 137 582 L 159 582" class="wire"/>
+  <text x="58" y="572" class="ext-label">Positional</text>
+  <text x="58" y="592" class="ext-label">Encoding</text>
+
+  <!-- Encoder Internal Wiring -->
+  <!-- Stem into Multi-Head Attention (Q, K, V) -->
+  <path d="M 168 573 L 168 502" class="wire-arrow"/>
+  <path d="M 168 522 Q 168 515 160 515 L 136 515 Q 128 515 128 507 L 128 502" class="wire-arrow"/>
+  <path d="M 168 522 Q 168 515 176 515 L 200 515 Q 208 515 208 507 L 208 502" class="wire-arrow"/>
+
+  <!-- Residual 1 (Encoder) -->
+  <path d="M 168 535 L 92 535 Q 84 535 84 527 L 84 441 Q 84 433 92 433 L 105 433" class="wire-arrow"/>
+
+  <!-- MHA -> Add & Norm 1 -> FFN -->
+  <path d="M 168 455 L 168 448" class="wire"/>
+  <path d="M 168 421 L 168 387" class="wire-arrow"/>
+
+  <!-- Residual 2 (Encoder) -->
+  <path d="M 168 402 L 92 402 Q 84 402 84 394 L 84 326 Q 84 318 92 318 L 105 318" class="wire-arrow"/>
+
+  <!-- FFN -> Add & Norm 2 -->
+  <path d="M 168 340 L 168 333" class="wire"/>
+
+  <!-- ================= DECODER (RIGHT) ================= -->
+  <rect x="290" y="155" width="185" height="395" class="group-box"/>
+  <text x="502" y="352" class="nx-label">N×</text>
+
+  <!-- Decoder: Masked Multi-Head Attention -->
+  <rect x="312" y="446" width="120" height="58" fill="#fce5cd" class="box"/>
+  <text x="372" y="459" class="label-sm">Masked</text>
+  <text x="372" y="475" class="label-sm">Multi-Head</text>
+  <text x="372" y="491" class="label-sm">Attention</text>
+
+  <!-- Decoder: Add & Norm (bottom) -->
+  <rect x="312" y="412" width="120" height="24" fill="#fff2cc" class="box"/>
+  <text x="372" y="424" class="label-sm">Add &amp; Norm</text>
+
+  <!-- Decoder: Multi-Head Attention (middle / cross-attn) -->
+  <rect x="312" y="330" width="120" height="44" fill="#fce5cd" class="box"/>
+  <text x="372" y="345" class="label-sm">Multi-Head</text>
+  <text x="372" y="361" class="label-sm">Attention</text>
+
+  <!-- Decoder: Add & Norm (middle) -->
+  <rect x="312" y="296" width="120" height="24" fill="#fff2cc" class="box"/>
+  <text x="372" y="308" class="label-sm">Add &amp; Norm</text>
+
+  <!-- Decoder: Feed Forward -->
+  <rect x="312" y="216" width="120" height="44" fill="#cfe2f3" class="box"/>
+  <text x="372" y="231" class="label-sm">Feed</text>
+  <text x="372" y="247" class="label-sm">Forward</text>
+
+  <!-- Decoder: Add & Norm (top) -->
+  <rect x="312" y="182" width="120" height="24" fill="#fff2cc" class="box"/>
+  <text x="372" y="194" class="label-sm">Add &amp; Norm</text>
+
+  <!-- Decoder Outputs & Embedding -->
+  <text x="372" y="715" class="ext-label">Outputs</text>
+  <text x="372" y="734" class="ext-label">(shifted right)</text>
+  <path d="M 372 700 L 372 672" class="wire-arrow"/>
+
+  <rect x="312" y="620" width="120" height="44" fill="#f4cccc" class="box"/>
+  <text x="372" y="635" class="label-sm">Output</text>
+  <text x="372" y="651" class="label-sm">Embedding</text>
+
+  <!-- Decoder Positional Encoding & Add (+) -->
+  <path d="M 372 620 L 372 594" class="wire-arrow"/>
+  <circle cx="372" cy="582" r="9" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <path d="M 367 582 L 377 582 M 372 577 L 372 587" stroke="#111111" stroke-width="1.5"/>
+
+  <circle cx="418" cy="582" r="15" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+  <path d="M 407 582 C 410.5 572, 414.5 572, 418 582 C 421.5 592, 425.5 592, 429 582" fill="none" stroke="#111111" stroke-width="1.5"/>
+  <path d="M 403 582 L 381 582" class="wire"/>
+  <text x="486" y="572" class="ext-label">Positional</text>
+  <text x="486" y="592" class="ext-label">Encoding</text>
+
+  <!-- Decoder Internal Wiring -->
+  <!-- Stem into Masked MHA -->
+  <path d="M 372 573 L 372 507" class="wire-arrow"/>
+  <path d="M 372 527 Q 372 520 364 520 L 340 520 Q 332 520 332 512 L 332 507" class="wire-arrow"/>
+  <path d="M 372 527 Q 372 520 380 520 L 404 520 Q 412 520 412 512 L 412 507" class="wire-arrow"/>
+
+  <!-- Residual 1 (Decoder) -->
+  <path d="M 372 538 L 448 538 Q 456 538 456 530 L 456 432 Q 456 424 448 424 L 435 424" class="wire-arrow"/>
+
+  <!-- Masked MHA -> Add & Norm 1 -->
+  <path d="M 372 446 L 372 439" class="wire"/>
+
+  <!-- Add & Norm 1 -> Cross-Attention Q (right input) -->
+  <path d="M 372 412 L 372 404 Q 372 396 380 396 L 404 396 Q 412 396 412 388 L 412 377" class="wire-arrow"/>
+
+  <!-- Residual 2 (Decoder) -->
+  <path d="M 372 404 L 448 404 Q 456 404 456 396 L 456 316 Q 456 308 448 308 L 435 308" class="wire-arrow"/>
+
+  <!-- Cross-Attention -> Add & Norm 2 -> FFN -->
+  <path d="M 372 330 L 372 323" class="wire"/>
+  <path d="M 372 296 L 372 263" class="wire-arrow"/>
+
+  <!-- Residual 3 (Decoder) -->
+  <path d="M 372 278 L 448 278 Q 456 278 456 270 L 456 202 Q 456 194 448 194 L 435 194" class="wire-arrow"/>
+
+  <!-- FFN -> Add & Norm 3 -->
+  <path d="M 372 216 L 372 209" class="wire"/>
+
+  <!-- ================= ENCODER TO DECODER BRIDGE ================= -->
+  <path d="M 168 306 L 168 271 Q 168 263 176 263 L 262 263 Q 270 263 270 271 L 270 388 Q 270 396 278 396 L 324 396 Q 332 396 332 388 L 332 377" class="wire-arrow"/>
+  <path d="M 332 396 L 364 396 Q 372 396 372 388 L 372 377" class="wire-arrow"/>
+
+  <!-- ================= TOP OUTPUT LAYERS ================= -->
+  <path d="M 372 182 L 372 145" class="wire-arrow"/>
+
+  <rect x="312" y="114" width="120" height="28" fill="#d9d2e9" class="box"/>
+  <text x="372" y="128" class="label-sm">Linear</text>
+
+  <path d="M 372 114 L 372 91" class="wire-arrow"/>
+
+  <rect x="312" y="60" width="120" height="28" fill="#d9ead3" class="box"/>
+  <text x="372" y="74" class="label-sm">Softmax</text>
+
+  <path d="M 372 60 L 372 34" class="wire-arrow"/>
+  <text x="372" y="18" class="ext-label">Probabilities</text>
+</svg>
